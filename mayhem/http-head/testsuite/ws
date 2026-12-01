@@ -1,0 +1,6 @@
+GET /v1/realtime?model=a%20b+c&voice HTTP/1.1
+Host: x
+Connection: keep-alive, Upgrade
+Upgrade: websocket
+Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==
+

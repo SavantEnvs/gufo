@@ -1,0 +1,9 @@
+project: savantenvs/gufo
+target: gguf-reader
+cmds:
+  - cmd: /mayhem/fuzz_gguf_reader
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gguf-reader/testsuite
